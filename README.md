@@ -18,7 +18,7 @@ This repository is dedicated to collecting **reproducible bug reports**, **commu
 
 ### 🧩 BloomingChat Basic (Lightweight Wireframe Edition)
 - **Live Demo & Sandbox:** [Try the Basic Live Demo](https://svelte-mobile-app-basic.pages.dev/)
-- **Get Basic Edition:** *Coming Soon (Gumroad & Polar)*
+- **Get Basic Edition:** [Gumroad Store](https://blooming507.gumroad.com/l/bloomingchat-basic) | [Polar Store](https://buy.polar.sh/polar_cl_kZbEY6PrksKXNmwiePNYrzHgNU6AJQqoYW4Qv1HXXga)
 
 ---
 
