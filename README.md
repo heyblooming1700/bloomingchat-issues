@@ -5,8 +5,8 @@ Welcome to the public issue tracker for **BloomingChat** & **BloomingChat Basic*
 This repository is dedicated to collecting **reproducible bug reports**, **community feedback**, and **feature suggestions** for both editions.
 
 ⚡ **Launch Special (Limited to first 5 buyers):** Discounts are automatically applied via the Gumroad links below (or enter the codes at checkout on Polar):
-- ⚡ **Pro — Standard License:** [Get it for $79 ($50 OFF)](https://gumroad.com/...) *(Code: `EARLYBIRD50`)*
-- 🚀 **Pro — Extended License:** [Get it for $159 ($90 OFF)](https://gumroad.com/...) *(Code: `EARLYBIRD90`)*
+- ⚡ **Pro — Standard License:** [Get it for $79 ($50 OFF)](https://blooming507.gumroad.com/l/bloomingchat/EARLYBIRD50) *(Code: `EARLYBIRD50`)*
+- 🚀 **Pro — Extended License:** [Get it for $159 ($90 OFF)](https://blooming507.gumroad.com/l/bloomingchat/EARLYBIRD90) *(Code: `EARLYBIRD90`)*
 
 ---
 
@@ -14,10 +14,10 @@ This repository is dedicated to collecting **reproducible bug reports**, **commu
 
 ### 🎨 BloomingChat (Full-Stack + Visual Assets)
 - **Live Demo & Sandbox:** [Try the Pro Live Demo](https://svelte-mobile-app-pro.pages.dev/)
-- **Get Pro Edition:** [Gumroad Store](https://...) | [Polar Store](https://...)
+- **Get Pro Edition:** [Gumroad Store](https://blooming507.gumroad.com/l/bloomingchat) | [Polar Store](https://...)
 
 ### 🧩 BloomingChat Basic (Lightweight Wireframe Edition)
-- **Live Demo & Sandbox:** [Try the Basic Live Demo](https://svelte-mobile-app-basic.pages.dev)
+- **Live Demo & Sandbox:** [Try the Basic Live Demo](https://svelte-mobile-app-basic.pages.dev/)
 - **Get Basic Edition:** [Gumroad Store](https://...) | [Polar Store](https://...)
 
 ---
