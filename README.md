@@ -14,11 +14,11 @@ This repository is dedicated to collecting **reproducible bug reports**, **commu
 
 ### 🎨 BloomingChat (Full-Stack + Visual Assets)
 - **Live Demo & Sandbox:** [Try the Pro Live Demo](https://svelte-mobile-app-pro.pages.dev/)
-- **Get Pro Edition:** [Gumroad Store](https://blooming507.gumroad.com/l/bloomingchat) | [Polar Store](https://...)
+- **Get Pro Edition:** [Gumroad Store](https://blooming507.gumroad.com/l/bloomingchat) | [Polar Store](https://buy.polar.sh/polar_cl_FxikTeoOznNf9hJMgPjflVbYkDcfq2ZT3Sqam2IJ14w)
 
 ### 🧩 BloomingChat Basic (Lightweight Wireframe Edition)
 - **Live Demo & Sandbox:** [Try the Basic Live Demo](https://svelte-mobile-app-basic.pages.dev/)
-- **Get Basic Edition:** [Gumroad Store](https://...) | [Polar Store](https://...)
+- **Get Basic Edition:** *Coming Soon (Gumroad & Polar)*
 
 ---
 
